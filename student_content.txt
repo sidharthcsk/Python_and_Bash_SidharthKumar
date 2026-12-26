@@ -1,0 +1,3 @@
+Python File Handling Assignment
+This file was created using open() and write().
+The content can then be read using file.read().
